@@ -1,1 +1,1 @@
-# project_ourwebsite
+This project is a fully functional Educational Website designed to provide students with easy access to learning resources, study materials, and interactive content. The platform focuses on creating a user-friendly and engaging experience that helps learners explore, practice, and grow in their academic journey.# project_ourwebsite
